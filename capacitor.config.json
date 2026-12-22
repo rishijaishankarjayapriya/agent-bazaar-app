@@ -1,0 +1,11 @@
+{
+  "appId": "com.rishijaishankarjayapriya.agentbazaar",
+  "appName": "Agent Bazaar",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

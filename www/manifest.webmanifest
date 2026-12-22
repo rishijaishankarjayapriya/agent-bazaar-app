@@ -1,0 +1,29 @@
+{
+ "name": "Agent Bazaar \u2014 AI Agent Marketplace",
+ "short_name": "Agent Bazaar",
+ "description": "Platform-owned AI agents for jobs, business, study and more. All languages, country-group pricing.",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#f7f0e1",
+ "theme_color": "#f7f0e1",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
