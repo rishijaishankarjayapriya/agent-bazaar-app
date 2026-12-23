@@ -27,7 +27,7 @@ body{margin:0}
 .top-actions{display:flex;gap:8px;min-width:0}
 @media(max-width:700px){.top-actions{flex:1 1 100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}.pill-select{min-width:0}.pill-select select{width:100%;min-width:0}}
 </style>
-<link rel="stylesheet" href="styles.css?v=17">
+<link rel="stylesheet" href="styles.css?v=18">
 <style>html,body{overflow-x:hidden!important;max-width:100vw}img,video,iframe,table{max-width:100%}*{box-sizing:border-box}@media(max-width:640px){[class*=grid]{max-width:100%}}</style><script>/*TCS-SAMPLE-PURGE-V2*/
 (function(){
 var NAMES={"Meena Akka":1,"Rajendran Anna":1,"Priya Madam":1,"Kumar (Tea Stall)":1,"Selvi Amma":1,
@@ -88,7 +88,20 @@ try{
 })();
 </script>
 </head>
-<body>
+<body><!-- TCS-SPLASH-START --><style>
+#tcsSplash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;text-align:center;color:#fff;background:radial-gradient(600px 400px at 50% 32%,#a78bfa33,transparent 65%),linear-gradient(165deg,#1a0b2e,#1a0b2e 55%,#a78bfa55 160%);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;transition:opacity .45s ease,visibility .45s}
+#tcsSplash.hide{opacity:0;visibility:hidden;pointer-events:none}
+#tcsSplash .lg{width:108px;height:108px;border-radius:30px;box-shadow:0 24px 60px #0009,0 0 0 2px #ffffff2e;animation:tcsPop .7s cubic-bezier(.2,1.4,.4,1) both,tcsFloat 2.2s ease-in-out .7s infinite}
+#tcsSplash h1{margin:20px 0 6px;font-size:2.3rem;font-weight:800;letter-spacing:-.02em;animation:tcsUp .6s .15s ease both}
+#tcsSplash p{margin:0;color:#ffffffc9;font-size:.98rem;animation:tcsUp .6s .25s ease both}
+#tcsSplash .bar{width:168px;height:6px;background:#ffffff2b;border-radius:99px;margin:26px auto 0;overflow:hidden}
+#tcsSplash .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a78bfa,#fff);border-radius:99px;animation:tcsLoad 1.35s ease forwards}
+#tcsSplash small{display:block;margin-top:16px;color:#ffffff8c;font-size:.78rem;letter-spacing:.06em}
+@keyframes tcsPop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes tcsFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes tcsUp{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@keyframes tcsLoad{to{width:100%}}
+</style><div id="tcsSplash" aria-hidden="true"><div><img class="lg" src="icon.svg" alt="Agent Bazaar logo"><h1>Agent Bazaar</h1><p>AI Agents for the World</p><div class="bar"><i></i></div><small>PRODUCT OF TECH CAREER STUDIO</small></div></div><script>(function(){var s=document.getElementById('tcsSplash');function h(){if(s){s.classList.add('hide');setTimeout(function(){s.remove()},500)}}setTimeout(h,1500);s.addEventListener('click',h)})();</script><!-- TCS-SPLASH-END -->
 <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
 <nav class="railnav" aria-label="Main menu">
   <div class="rail-logo">A<em>B</em></div>
@@ -138,8 +151,8 @@ try{
 <div id="toastRoot" aria-live="polite"></div>
 
 <script src="https://unpkg.com/qrcode-generator@1.4.4/qrcode.js"></script>
-<script src="core.js?v=17"></script>
-<script src="app.js?v=17"></script>
+<script src="core.js?v=18"></script>
+<script src="app.js?v=18"></script>
 <footer style="text-align:center;padding:18px 16px 96px;font-size:.78rem;letter-spacing:.04em;color:#8a6d3b">© 2026 Tech Career Studio. Product of Tech Career Studio.</footer>
 
 <!--tcs-wave2-->
@@ -355,8 +368,9 @@ function storedSession(){try{var r=JSON.parse(localStorage.getItem("tcs_rest_ses
    var sess=v&&(v.access_token?v:(v.currentSession||null));
    if(sess&&sess.access_token&&sess.user)return sess;}catch(e){}}}
  return null;}
+var AUTH_REDIRECT="https://rishijaishankarjayapriya.github.io/agent-bazaar/";
 function googleUrl(){return SB_URL+"/auth/v1/authorize?provider=google&redirect_to="+
- encodeURIComponent(location.href.split("#")[0]);}
+ encodeURIComponent(AUTH_REDIRECT);}
 window.__tcsGoogleUrl=googleUrl;
 function profileKey(){return SLUG+"-profile";}
 function localProfile(){try{return JSON.parse(localStorage.getItem("tcs_profile_"+SLUG)||"null");}catch(e){return null;}}
@@ -471,7 +485,7 @@ document.getElementById("tcs-google").onclick=function(){
  say("Opening Google…",1);
  ensureAuth().then(function(){var c=client();
   if(!c){window.__tcsGoogleRedirect=googleUrl();location.href=googleUrl();return;}
-  c.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.href.split("#")[0]}})
+  c.auth.signInWithOAuth({provider:"google",options:{redirectTo:AUTH_REDIRECT}})
   .then(function(r){if(r.error){window.__tcsGoogleRedirect=googleUrl();location.href=googleUrl();}})
   .catch(function(){window.__tcsGoogleRedirect=googleUrl();location.href=googleUrl();});});};
 document.getElementById("tcs-send-otp").onclick=function(){
@@ -661,5 +675,113 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 })();
 </script>
 <!--/tcs-drawer-nav-->
+
+<!-- tcs-chatbot-ai v1 -->
+<style>
+#tcsChatFab{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:2147481500;border:0;border-radius:999px;padding:12px 16px;font:700 14px system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,#6d28d9,#2563eb);box-shadow:0 10px 28px rgba(0,0,0,.35);cursor:pointer}
+#tcsChatPanel{position:fixed;left:14px;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:2147481500;width:min(380px,calc(100vw - 28px));height:min(540px,calc(100dvh - 110px));background:#fff;color:#111;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.4);display:none;flex-direction:column;overflow:hidden;font-family:system-ui,sans-serif}
+#tcsChatPanel.open{display:flex}
+#tcsChatPanel .tc-head{background:linear-gradient(135deg,#6d28d9,#2563eb);color:#fff;padding:14px 16px;display:flex;gap:10px;align-items:center}
+#tcsChatPanel .tc-head b{font-size:16px}#tcsChatPanel .tc-head small{display:block;opacity:.85}
+#tcsChatPanel .tc-head button{margin-left:auto;background:transparent;border:0;color:#fff;font-size:18px;cursor:pointer}
+#tcsChatBody{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:9px;background:#f6f7fb}
+#tcsChatBody .tc-msg{max-width:85%;padding:10px 13px;border-radius:16px;font-size:14px;line-height:1.45;white-space:pre-wrap;word-break:break-word}
+#tcsChatBody .tc-ai{background:#fff;align-self:flex-start;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+#tcsChatBody .tc-me{background:#2563eb;color:#fff;align-self:flex-end}
+#tcsChatChips{display:flex;gap:7px;flex-wrap:wrap;padding:9px 12px;background:#fff;border-top:1px solid #e5e7eb}
+#tcsChatChips button{border:1px solid #c7d2fe;background:#eef2ff;color:#3730a3;border-radius:999px;padding:6px 11px;font-size:12px;cursor:pointer}
+#tcsChatFoot{display:flex;gap:8px;padding:11px;background:#fff;border-top:1px solid #e5e7eb}
+#tcsChatFoot input{flex:1;min-width:0;border:1px solid #d1d5db;border-radius:12px;padding:11px;font-size:14px}
+#tcsChatFoot button{border:0;border-radius:12px;padding:0 14px;background:#2563eb;color:#fff;font-weight:700;cursor:pointer}
+#tcsChatFoot .tc-mic{background:#eef2ff;color:#3730a3}
+</style>
+<button id="tcsChatFab" aria-label="Open AI chatbot">🤖 AI Chat</button>
+<div id="tcsChatPanel" role="dialog" aria-label="AI chatbot">
+<div class="tc-head"><div>🤖</div><div><b>Agent Bazaar AI</b><small>42 AI agents for work & business · Ask me anything</small></div><button id="tcsChatClose" aria-label="Close chat">✕</button></div>
+<div id="tcsChatBody"></div>
+<div id="tcsChatChips"></div>
+<div id="tcsChatFoot"><button class="tc-mic" id="tcsChatMic" aria-label="Voice input">🎤</button><input id="tcsChatIn" placeholder="Ask in English / Tanglish…" autocomplete="off"><button id="tcsChatSend">Send</button></div>
+</div>
+<script>
+(function(){var CFG={"slug": "agent-bazaar", "name": "Agent Bazaar", "tag": "42 AI agents for work & business", "topics": [["agents", "Store has 42 agents for writing, business, study and more. Open any agent and start."], ["price", "One session starts at ₹49. Plus ₹294/month and Pro ₹588/month give more usage."], ["own agent", "Agents are built and owned by Agent Bazaar — you use them, no export or resale."]]};var KEY='tcs-chat-'+CFG.slug;var body=document.getElementById('tcsChatBody'),panel=document.getElementById('tcsChatPanel'),input=document.getElementById('tcsChatIn');
+function add(t,who){var d=document.createElement('div');d.className='tc-msg '+(who==='me'?'tc-me':'tc-ai');d.textContent=t;body.appendChild(d);body.scrollTop=body.scrollHeight;try{var h=JSON.parse(localStorage.getItem(KEY)||'[]');h.push([who,t]);localStorage.setItem(KEY,JSON.stringify(h.slice(-30)))}catch(e){}return d}
+function reply(q){q=(' '+q.toLowerCase()+' ');
+ for(var i=0;i<CFG.topics.length;i++){var ks=CFG.topics[i][0].split(' ');for(var j=0;j<ks.length;j++){if(ks[j].length>2&&q.indexOf(ks[j])>-1)return CFG.topics[i][1]}}
+ if(/price|plan|cost|charge|subscription|evlo|rate/.test(q))return 'Open the Pricing section in '+CFG.name+' to see all plans with features. Trial starts at just ₹10.xx for 1 day in most apps.';
+ if(/pay|upi|fampay|utr|access code|unlock|verify/.test(q))return 'Pay the exact amount shown (unique paise) to the FamPay UPI QR, then enter your email + 12-digit UTR. Access unlocks automatically after exact amount + UTR match. Never share a screenshot alone.';
+ if(/login|sign|google|otp|password|account/.test(q))return 'Login is mandatory and safe: Continue with Google, or email login code, or email + password. Your data syncs to your account.';
+ if(/refund|cancel/.test(q))return 'For refund or cancellation help, message Tech Career Studio on WhatsApp: 9047070597 with your payment UTR.';
+ if(/contact|support|help|whatsapp|phone|problem|issue|error|work aagala|varala/.test(q))return 'I can help here — ask about features, price, payment or login. For human support, WhatsApp Tech Career Studio: 9047070597.';
+ if(/language|tamil|hindi|english/.test(q))return CFG.name+' is English by default for the whole world. You can ask me in Tanglish too — I understand.';
+ if(/hi|hello|hey|vanakkam|hai/.test(q))return 'Hello! 👋 I am '+CFG.name+' AI. Ask me about '+CFG.tag.toLowerCase()+', price, payment or login.';
+ if(/thank|nandri|super|good|nice/.test(q))return 'You are welcome! 😊 Anything else about '+CFG.name+'?';
+ if(/who|owner|company|tech career/.test(q))return CFG.name+' is a Product of Tech Career Studio, Salem.';
+ if(/time|date|today/.test(q))return 'Today is '+new Date().toLocaleString('en-IN',{dateStyle:'full',timeStyle:'short'})+'.';
+ var m=q.match(/(\d+(?:\.\d+)?)\s*([+\-*/x])\s*(\d+(?:\.\d+)?)/);if(m){var a=+m[1],b=+m[3],r=m[2]==='+'?a+b:m[2]==='-'?a-b:(m[2]==='/'?(b?a/b:'∞'):a*b);return a+' '+m[2]+' '+b+' = '+r}
+ return 'Good question! In '+CFG.name+' I can explain: '+CFG.topics.map(function(t){return t[0]}).join(', ')+', price, payment and login. Tap a suggestion below or ask in simple words.'}
+function send(t){t=(t||input.value).trim();if(!t)return;input.value='';add(t,'me');var wait=add('Thinking…','ai');setTimeout(function(){wait.textContent=reply(t);body.scrollTop=body.scrollHeight;try{var h=JSON.parse(localStorage.getItem(KEY)||'[]');h[h.length-1]=['ai',wait.textContent];localStorage.setItem(KEY,JSON.stringify(h))}catch(e){}},450)}
+document.getElementById('tcsChatFab').onclick=function(){panel.classList.toggle('open');if(panel.classList.contains('open')&&!body.children.length){var h=[];try{h=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}if(h.length){h.forEach(function(x){var d=document.createElement('div');d.className='tc-msg '+(x[0]==='me'?'tc-me':'tc-ai');d.textContent=x[1];body.appendChild(d)})}else add('Hello! 👋 I am '+CFG.name+' AI assistant. Ask me anything about this app.','ai');setTimeout(function(){input.focus()},200)}};
+document.getElementById('tcsChatClose').onclick=function(){panel.classList.remove('open')};
+document.getElementById('tcsChatSend').onclick=function(){send()};
+input.addEventListener('keydown',function(e){if(e.key==='Enter')send()});
+var chips=document.getElementById('tcsChatChips');CFG.topics.slice(0,4).concat([['Price plans'],['Payment help'],['Login help']]).forEach(function(t){var b=document.createElement('button');b.textContent=t[0];b.onclick=function(){send(t[0])};chips.appendChild(b)});
+document.getElementById('tcsChatMic').onclick=function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){add('Voice input is not supported in this browser. Please type your question.','ai');return}var r=new SR();r.lang='en-IN';r.onresult=function(e){send(e.results[0][0].transcript)};r.start()};
+window.TCSChat={open:function(){panel.classList.add('open')},ask:send};
+})();
+</script>
+<!-- /tcs-chatbot-ai -->
+<!--tcs-login-visible-->
+<script id="tcs-login-visible-js">
+(function(){
+var KEY="tcs_login_seen_"+location.pathname;
+try{if(sessionStorage.getItem(KEY))return;}catch(e){}
+function email(){
+ var em=document.getElementById("tcs-pm-email");
+ if(em&&em.textContent.trim())return em.textContent.trim();
+ try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+  if(/^tcs_profile_/.test(k)){var p=JSON.parse(localStorage.getItem(k)||"null");if(p&&p.email)return p.email;}
+  if(/^sb-.*-auth-token$/.test(k)){var v=JSON.parse(localStorage.getItem(k)||"null");
+   var s=v&&(v.access_token?v:(v.currentSession||null));if(s&&s.user&&s.user.email)return s.user.email;}}}catch(e){}
+ return "";}
+function show(){
+ var gate=document.getElementById("tcs-auth-gate");
+ var name="this app";
+ if(gate){var h=gate.querySelector("h1");if(h&&h.textContent.trim())name=h.textContent.trim();}
+ var ov=document.createElement("div");ov.id="tcs-login-visible";
+ ov.setAttribute("role","dialog");ov.setAttribute("aria-modal","true");ov.setAttribute("aria-label","Login");
+ ov.style.cssText="position:fixed;inset:0;z-index:2147483100;background:linear-gradient(160deg,#0b1220 0%,#111827 60%,#1f2937 100%);display:flex;align-items:center;justify-content:center;padding:18px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif";
+ var em=email();
+ ov.innerHTML='<div style="background:#fff;color:#111827;border-radius:20px;padding:26px 22px;width:100%;max-width:400px;box-shadow:0 24px 60px rgba(0,0,0,.45);text-align:center">'
+ +'<div style="font-size:40px;line-height:1">🔐</div>'
+ +'<h1 style="font-size:1.45rem;margin:12px 0 6px"></h1>'
+ +'<p style="color:#4b5563;margin:0 0 4px">Login to continue.</p>'
+ +(em?'<p style="color:#111827;font-weight:700;margin:0 0 18px;overflow-wrap:anywhere"></p>':'<p style="margin:0 0 18px"></p>')
+ +'<button type="button" id="tcs-lv-continue" style="display:block;width:100%;min-height:52px;border:0;border-radius:14px;background:#4f46e5;color:#fff;font-weight:800;font-size:1rem;cursor:pointer;padding:14px"></button>'
+ +'<button type="button" id="tcs-lv-switch" style="display:block;width:100%;min-height:48px;border:0;background:transparent;color:#4f46e5;font-weight:700;font-size:.95rem;cursor:pointer;padding:12px 8px 2px">Use a different account</button>'
+ +'<div style="color:#9ca3af;font-size:.78rem;margin-top:14px">© 2026 Tech Career Studio. Product of Tech Career Studio.</div></div>';
+ ov.querySelector("h1").textContent=name;
+ if(em)ov.querySelectorAll("p")[1].textContent="Logged in as "+em;
+ ov.querySelector("#tcs-lv-continue").textContent="Continue to "+name;
+ document.body.appendChild(ov);
+ document.getElementById("tcs-lv-continue").onclick=function(){
+  try{sessionStorage.setItem(KEY,"1");}catch(e){}ov.remove();};
+ document.getElementById("tcs-lv-switch").onclick=function(){
+  try{sessionStorage.removeItem(KEY);}catch(e){}
+  if(window.tcsAuthLogout){window.tcsAuthLogout();return;}
+  try{for(var i=localStorage.length-1;i>=0;i--){var k=localStorage.key(i);
+   if(/^sb-/.test(k)||/^tcs_rest_session_/.test(k)||/^tcs_profile_/.test(k))localStorage.removeItem(k);}}catch(e){}
+  location.reload();};}
+var tries=0;
+function check(){
+ tries++;
+ var gate=document.getElementById("tcs-auth-gate");
+ var btn=document.getElementById("tcs-profile-btn");
+ if(btn&&!btn.hidden&&(!gate||gate.hidden)){show();return;}
+ if(gate&&!gate.hidden&&tries>10){try{sessionStorage.setItem(KEY,"1");}catch(e){}return;}
+ if(tries<60)setTimeout(check,500);}
+setTimeout(check,1800);
+})();
+</script>
+<!--/tcs-login-visible-->
 <a href="privacy.html" style="position:fixed;left:10px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:60;font-size:11px;color:#123332;background:rgba(247,240,225,.94);border:1px solid #123332;padding:4px 8px;border-radius:999px;text-decoration:none">Privacy</a><script>if(window.Capacitor&&navigator.serviceWorker){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister()))}</script></body>
 </html>
