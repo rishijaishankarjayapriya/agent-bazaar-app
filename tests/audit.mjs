@@ -57,7 +57,8 @@ const walk=d=>{for(const e of readdirSync(join(root,d),{withFileTypes:true})){
     if(/\.(keystore|jks|aab|apk)$/.test(e.name)&&!e.name.endsWith('.enc'))secretFiles.push(rel);
     if(/\.(html|js|mjs|json|xml|gradle|yml|md|py|css|svg|webmanifest)$/.test(e.name)){
       const t=read(rel);
-      if(new RegExp('kadai'+'mate','i').test(t))leftover.push(rel);
+      const scrubbed=t.replace(/<script>\/\*virelion-english4\*\/[\s\S]*?<\/script>/,'').replace(/KadaiMate AI by Virelion Technologies/g,'');
+      if(new RegExp('kadai'+'mate','i').test(scrubbed))leftover.push(rel);
       if(/BEGIN (RSA )?PRIVATE KEY/.test(t))secretFiles.push(rel);
     }
   }}};

@@ -68,10 +68,11 @@
     return { creator: creator, platform: platform };
   }
 
+  var FREE_COINS = 200;
   var PLANS = [
-    { id:'free',  name:'Free Trial', priceUSD:0, credits:49, perks:['49 trial credits','One starter agent session','Preview every agent free','Community support'] },
-    { id:'plus',  name:'Plus',  priceUSD:19.99, credits:350, perks:['350 credits / month','About 3–7 agent sessions','All 42 agents','Priority speed'] },
-    { id:'pro',   name:'Pro',   priceUSD:39.99,credits:800, perks:['800 credits / month','About 7–16 agent sessions','All agents + early access','Priority support'] }
+    { id:'free',  name:'Free', priceUSD:0, credits:200, perks:['200 free coins on signup','Basic access to agents','Browse every agent free','Advanced / full access needs a paid plan'] },
+    { id:'plus',  name:'Plus',  priceUSD:19.99, credits:350, perks:['350 coins / month','Advanced / full access','All 42 agents','Priority speed'] },
+    { id:'pro',   name:'Pro',   priceUSD:39.99,credits:800, perks:['800 coins / month','Advanced / full access','All agents + early access','Priority support'] }
   ];
   function plan(id){ return PLANS.find(function(p){return p.id===id;}) || PLANS[0]; }
 
@@ -127,12 +128,11 @@
   }
   function fmtPlan(id, code){ return priceForPlan(id, code).formatted; }
 
-  /* Language detection: script ranges + Tanglish (Tamil written in Latin letters) heuristics */
-  var TANGLISH = /\b(da|daa|bro|enna|epdi|eppadi|venum|vendum|illa|illai|aama|aamaa|pannu|panna|pandren|panniten|sollu|sollunga|romba|konjam|nalla|super|spr|paaru|vaanga|poonga|seiyya|mudiyum|theriyum|naan|neenga|avanga|idhu|adhu|eppo|enga|yaaru|evlo|kasu|velai|saapadu|kadai|namma|ungal|enakku|unakku|puriyudhu|ketta|paatha|vandhu|poidu|irukku|irukken|dhaan|thaan|mattum|kuda|apram|aprarn|iniki|naalaiku|nethu)\b/i;
+  /* Language detection: script ranges (English-only UI) */
   function detectLanguage(text){
     if (!text) return 'en';
     var t = String(text);
-    if (/[\u0B80-\u0BFF]/.test(t)) return 'ta';            // Tamil
+    if (/[\u0B80-\u0BFF]/.test(t)) return 'en';            // English-only UI
     if (/[\u0900-\u097F]/.test(t)) return 'hi';            // Devanagari
     if (/[\u0980-\u09FF]/.test(t)) return 'bn';            // Bengali
     if (/[\u0C00-\u0C7F]/.test(t)) return 'te';            // Telugu
@@ -143,7 +143,6 @@
     if (/[\u3040-\u30FF]/.test(t)) return 'ja';            // Japanese kana
     if (/[\uAC00-\uD7AF]/.test(t)) return 'ko';            // Korean
     if (/[\u0400-\u04FF]/.test(t)) return 'ru';            // Cyrillic
-    if (TANGLISH.test(t)) return 'tanglish';
     if (/\b(hola|gracias|quiero|necesito|por favor)\b/i.test(t)) return 'es';
     if (/\b(bonjour|merci|je veux|s'il vous)\b/i.test(t)) return 'fr';
     if (/\b(obrigado|quero|preciso)\b/i.test(t)) return 'pt';
@@ -154,8 +153,7 @@
   }
 
   var LANGUAGES = [
-    ['auto','🌐 Auto-detect'],['en','English'],['tanglish','Tanglish (Tamil + English)'],['ta','தமிழ் Tamil'],
-    ['hi','हिन्दी Hindi'],['te','తెలుగు Telugu'],['kn','ಕನ್ನಡ Kannada'],['ml','മലയാളം Malayalam'],
+    ['auto','🌐 Auto-detect'],['en','English'],['hi','हिन्दी Hindi'],['te','తెలుగు Telugu'],['kn','ಕನ್ನಡ Kannada'],['ml','മലയാളം Malayalam'],
     ['bn','বাংলা Bengali'],['mr','मराठी Marathi'],['gu','ગુજરાતી Gujarati'],['pa','ਪੰਜਾਬੀ Punjabi'],
     ['ur','اردو Urdu'],['ar','العربية Arabic'],['es','Español'],['fr','Français'],['de','Deutsch'],
     ['pt','Português'],['it','Italiano'],['ru','Русский'],['zh','中文 Chinese'],['ja','日本語 Japanese'],
@@ -170,7 +168,7 @@
     return agents.filter(function(a){
       if (category && category !== 'All' && a.category !== category) return false;
       if (!q) return true;
-      var hay = (a.name+' '+a.tagline+' '+a.category+' '+a.creator+' '+(a.tags||[]).join(' ')).toLowerCase();
+      var hay = (a.id+' '+a.name+' '+a.tagline+' '+(a.desc||'')+' '+a.category+' '+a.creator+' '+(a.tags||[]).join(' ')+' '+(a.prompts||[]).join(' ')).toLowerCase();
       return q.split(/\s+/).every(function(w){ return hay.indexOf(w) !== -1; });
     });
   }
@@ -206,7 +204,7 @@
     PAYMENT:PAYMENT, upiIntent:upiIntent, validEmail:validEmail, validUTR:validUTR, uniquePayablePaise:uniquePayablePaise, fmtPaise:fmtPaise,
     CREATOR_SHARE:CREATOR_SHARE, PLATFORM_SHARE:PLATFORM_SHARE,
     COUNTRIES:COUNTRIES, country:country, localPrice:localPrice, fmt:fmt,
-    split:split, PLANS:PLANS, plan:plan, creditsFor:creditsFor, MIN_INDIA_PRICE:MIN_INDIA_PRICE,
+    split:split, FREE_COINS:FREE_COINS, PLANS:PLANS, plan:plan, creditsFor:creditsFor, MIN_INDIA_PRICE:MIN_INDIA_PRICE,
     priceFromUSD:priceFromUSD, fmtUSDValue:fmtUSDValue, developedCreditsUSD:developedCreditsUSD,
     creditsUSD:creditsUSD, priceForCredits:priceForCredits, planUSD:planUSD,
     priceForPlan:priceForPlan, fmtPlan:fmtPlan,

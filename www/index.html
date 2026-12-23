@@ -1,6 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>/*virelion-english4*/(function(){try{
+var OLDWA='919876'+'543210',NEWWA='919047070597';var OLD='techcareerstudio'+'.salem@'+'gmail.com',NEW='vireliontechnologies@gmail.com';
+var GREET="Welcome 🙏 I am KadaiMate AI. Ask me: 'Today's sales?', 'Which stock is low?', 'Who owes credit?', 'Tomorrow's forecast'. You can also use voice 🎤";
+var PAIRS=[['PHONE THIRUPPU DA!','ROTATE YOUR PHONE!'],['Phone thiruppu da!','Rotate your phone!'],['THIRUPPU','ROTATE'],['Vanakkam anna','Welcome'],['Welcome anna','Welcome'],['Vanakkam','Welcome'],['vanakkam','welcome'],['Naan KadaiMate AI','I am KadaiMate AI'],['Innaiki sales evlo?','How much did we sell today?'],['Stock low edhu?','What stock is low?'],['Udhaar yaar evlo?','Who owes credit?'],['Naalaikku forecast','Tomorrow forecast'],['Naalaiku forecast','Tomorrow forecast'],['Tanglish / Tamil / English-la kelunga','Ask in English'],['English-la kelunga','Ask in English'],['Voice-um pesalam','Voice works too'],['voice reply-um varum','voice replies are available'],['En location','My location'],['en location','my location'],['Order edukka','Take orders'],['Bill podu','Create bills'],['Ledger paaru','View ledger'],['Stock paaru','View stock'],['Report paaru','View reports'],['Yaaru kadan, reminder anupu','See who owes credit and send reminders'],['Innaiki enna nadakkudhu','What is happening today'],['oru paarvaiyilae','at a glance'],['kelunga','please ask'],['pesalam','we can talk']];
+function scrub(v,blankOld){if(typeof v!=='string'||!v)return v;var o=v;
+ o=o.replace(/(?:Vanakkam|Welcome) anna[\s\S]{0,260}?Voice-um pesalam\s*🎤/g,GREET);
+ o=o.replace(/(?:Vanakkam|Welcome) anna[^"\\]{0,260}?kelunga[^"\\]{0,80}/g,GREET);
+ PAIRS.forEach(function(p){o=o.split(p[0]).join(p[1])});
+ o=o.split(OLD).join(blankOld?'':NEW);o=o.split(OLDWA).join(NEWWA);o=o.split('98765'+'43210').join('9047070597');
+ return o}
+window.__virelionScrubString=function(v){return scrub(v,/kadaimate/.test(location.pathname))};
+window.__virelionOldEmail=OLD;
+[localStorage,sessionStorage].forEach(function(st){try{for(var i=st.length-1;i>=0;i--){var k=st.key(i);if(!k||/password|token/i.test(k))continue;var v=st.getItem(k),n=scrub(v,/kadaimate-v1/.test(k));if(n!==v)st.setItem(k,n)}}catch(e){}});
+var busy=false;
+function fixDom(){if(busy||!document.body)return;busy=true;try{
+ document.querySelectorAll('input,textarea').forEach(function(el){
+  if(el.value&&el.value.indexOf(OLD)>-1)el.value='';
+  if(el.placeholder){var p=scrub(el.placeholder,false);if(p!==el.placeholder)el.placeholder=p}});
+ var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
+ while(n=w.nextNode()){if(!n.nodeValue)continue;var t=scrub(n.nodeValue,false);if(t!==n.nodeValue)n.nodeValue=t}
+}catch(e){}busy=false}
+function start(){fixDom();
+ try{var t=null;new MutationObserver(function(){if(busy)return;clearTimeout(t);t=setTimeout(fixDom,120)}).observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['value','placeholder']})}catch(e){}
+ var c=0,iv=setInterval(function(){fixDom();if(++c>30)clearInterval(iv)},1000)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+}catch(e){}})();</script><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Agent Bazaar — The AI Agent Souk for the World</title>
@@ -27,12 +52,12 @@ body{margin:0}
 .top-actions{display:flex;gap:8px;min-width:0}
 @media(max-width:700px){.top-actions{flex:1 1 100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}.pill-select{min-width:0}.pill-select select{width:100%;min-width:0}}
 </style>
-<link rel="stylesheet" href="styles.css?v=18">
-<style>html,body{overflow-x:hidden!important;max-width:100vw}img,video,iframe,table{max-width:100%}*{box-sizing:border-box}@media(max-width:640px){[class*=grid]{max-width:100%}}</style><script>/*TCS-SAMPLE-PURGE-V2*/
+<link rel="stylesheet" href="styles.css?v=azfix4">
+<style>html,body{overflow-x:hidden!important;max-width:100vw}img,video,iframe,table{max-width:100%}*{box-sizing:border-box}@media(max-width:640px){[class*=grid]{max-width:100%}}</style><script>/*VIR-SAMPLE-PURGE-V2*/
 (function(){
 var NAMES={"Meena Akka":1,"Rajendran Anna":1,"Priya Madam":1,"Kumar (Tea Stall)":1,"Selvi Amma":1,
 "Sri Murugan Stores":1,"Sri Murugan Stores — Branch 2":1,"Salem Wholesale Mart":1,"Ponni Rice Traders":1,
-"FreshVeg Salem":1,"DailyDairy Distributors":1,"Weekend Fresh Offer":1,"Udhaar Gentle Reminder":1,
+"FreshVeg Salem":1,"DailyDairy Distributors":1,"Weekend Fresh Offer":1,["Udh"+"aar Gentle Reminder"]:1,
 "(Sample) Anitha":1,"(Sample) Kumar":1,"Anitha (Sample)":1,"Divya (Sample)":1,"Rahul (Sample)":1,
 "Karthik (Sample)":1,"Demo Student":1};
 var IDS={"c1":1,"c2":1,"c3":1,"c4":1,"c5":1,"o1":1,"o2":1,"o3":1,"o4":1,"u1":1,"u2":1,"u3":1,"u4":1,
@@ -88,7 +113,7 @@ try{
 })();
 </script>
 </head>
-<body><!-- TCS-SPLASH-START --><style>
+<body><!-- VIR-SPLASH-START --><style>
 #tcsSplash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;text-align:center;color:#fff;background:radial-gradient(600px 400px at 50% 32%,#a78bfa33,transparent 65%),linear-gradient(165deg,#1a0b2e,#1a0b2e 55%,#a78bfa55 160%);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;transition:opacity .45s ease,visibility .45s}
 #tcsSplash.hide{opacity:0;visibility:hidden;pointer-events:none}
 #tcsSplash .lg{width:108px;height:108px;border-radius:30px;box-shadow:0 24px 60px #0009,0 0 0 2px #ffffff2e;animation:tcsPop .7s cubic-bezier(.2,1.4,.4,1) both,tcsFloat 2.2s ease-in-out .7s infinite}
@@ -101,7 +126,7 @@ try{
 @keyframes tcsFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes tcsUp{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
 @keyframes tcsLoad{to{width:100%}}
-</style><div id="tcsSplash" aria-hidden="true"><div><img class="lg" src="icon.svg" alt="Agent Bazaar logo"><h1>Agent Bazaar</h1><p>AI Agents for the World</p><div class="bar"><i></i></div><small>PRODUCT OF TECH CAREER STUDIO</small></div></div><script>(function(){var s=document.getElementById('tcsSplash');function h(){if(s){s.classList.add('hide');setTimeout(function(){s.remove()},500)}}setTimeout(h,1500);s.addEventListener('click',h)})();</script><!-- TCS-SPLASH-END -->
+</style><div id="tcsSplash" aria-hidden="true"><div><img class="lg" src="icon.svg" alt="Agent Bazaar logo"><h1>Agent Bazaar</h1><p>AI Agents for the World</p><div class="bar"><i></i></div><small><img src="https://rishijaishankarjayapriya.github.io/virelion-technologies/assets/virelion-logo.svg" alt="Virelion Technologies logo" style="width:20px;height:20px;border-radius:5px;vertical-align:-5px;margin-right:6px">PRODUCT OF VIRELION TECHNOLOGIES</small></div></div><script>(function(){var s=document.getElementById('tcsSplash');function h(){if(s){s.classList.add('hide');setTimeout(function(){s.remove()},500)}}setTimeout(h,1500);s.addEventListener('click',h)})();</script><!-- VIR-SPLASH-END -->
 <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
 <nav class="railnav" aria-label="Main menu">
   <div class="rail-logo">A<em>B</em></div>
@@ -129,15 +154,15 @@ try{
       <span id="countryFlag" aria-hidden="true">🇮🇳</span>
       <select id="countrySelect" aria-label="Country pricing"></select>
     </label>
-    <button class="wallet-chip" id="walletChip" data-nav="pricing" title="Your credits">
-      <span class="coin" aria-hidden="true">◉</span><span id="walletCredits">49</span>
+    <button class="wallet-chip" id="walletChip" data-nav="pricing" title="Your coins">
+      <span class="coin" aria-hidden="true">◉</span><span id="walletCredits">200</span>
     </button>
   </div>
 </header>
 
 <div style="max-width:1100px;margin:0 auto;padding:0 14px">
 </div>
-<main id="app" tabindex="-1"></main>
+<main id="app" tabindex="-1"><div class="empty" style="padding:48px 16px;text-align:center"><h3>Loading agents…</h3><p>200 free coins for every new user.</p></div></main>
 
 <nav class="bottomnav" aria-label="Main">
   <button data-nav="home" class="bn-item"><span class="bn-ico">⌂</span><span data-i18n="store">Store</span></button>
@@ -151,9 +176,9 @@ try{
 <div id="toastRoot" aria-live="polite"></div>
 
 <script src="https://unpkg.com/qrcode-generator@1.4.4/qrcode.js"></script>
-<script src="core.js?v=18"></script>
-<script src="app.js?v=18"></script>
-<footer style="text-align:center;padding:18px 16px 96px;font-size:.78rem;letter-spacing:.04em;color:#8a6d3b">© 2026 Tech Career Studio. Product of Tech Career Studio.</footer>
+<script src="core.js?v=azfix4"></script>
+<script src="app.js?v=azfix4"></script>
+<footer style="text-align:center;padding:18px 16px 96px;font-size:.78rem;letter-spacing:.04em;color:#8a6d3b"><img src="https://rishijaishankarjayapriya.github.io/virelion-technologies/assets/virelion-logo.svg" alt="Virelion Technologies logo" style="width:22px;height:22px;border-radius:6px;vertical-align:-6px;margin-right:6px">© 2026 Virelion Technologies. Product of Virelion Technologies.<div class="virelion-wa-support" style="margin:14px 0;text-align:center"><a href="https://wa.me/919047070597" target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#fff;font-weight:800;padding:12px 20px;border-radius:999px;text-decoration:none">💬 WhatsApp Support</a></div><div style="margin-top:10px"><a href="privacy.html" style="color:#8a6d3b;font-weight:700">Privacy Policy</a> · <a href="privacy.html#terms" style="color:#8a6d3b;font-weight:700">Terms of Use</a></div></footer>
 
 <!--tcs-wave2-->
 <style id="tcs-wave2-css">
@@ -252,7 +277,7 @@ body:has(>#tcs-auth-gate:not([hidden]))>*:not(#tcs-auth-gate):not(#tcs-profile-b
 #tcs-auth-msg{min-height:22px;font-weight:700;color:#b91c1c;margin-top:10px;line-height:1.4}
 #tcs-auth-msg.ok{color:#047857}
 .tcs-auth-foot{font-size:.8rem;color:#6b7280;text-align:center;margin-top:12px}
-#tcs-profile-btn{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;width:36px;height:36px;border-radius:50%;z-index:2147482000;background:#2563eb;color:#fff;border:2px solid rgba(255,255,255,.9);font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+#tcs-profile-btn{position:fixed;top:calc(44px + env(safe-area-inset-top,0px));right:12px;width:36px;height:36px;border-radius:50%;z-index:2147482000;background:#2563eb;color:#fff;border:2px solid rgba(255,255,255,.9);font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 #tcs-profile-btn[hidden]{display:none}
 #tcs-profile-btn img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
 #tcs-profile-btn{overflow:hidden}
@@ -276,7 +301,7 @@ body:has(>#tcs-auth-gate:not([hidden]))>*:not(#tcs-auth-gate):not(#tcs-profile-b
   <h1>Agent Bazaar</h1>
   <p id="tcs-auth-sub">Login to continue. Your data syncs safely to your account.</p>
   <div id="tcs-auth-login">
-   <button type="button" class="tcs-auth-btn tcs-auth-google" id="tcs-google" disabled><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>Continue with Google</button>
+   <button type="button" class="tcs-auth-btn tcs-auth-google" id="tcs-google"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>Continue with Google</button>
    <div class="tcs-auth-or">— or with email —</div>
    <label for="tcs-email">Email</label>
    <input id="tcs-email" type="email" autocomplete="email" placeholder="you@example.com">
@@ -296,7 +321,7 @@ body:has(>#tcs-auth-gate:not([hidden]))>*:not(#tcs-auth-gate):not(#tcs-profile-b
   </div>
   <form id="tcs-profile-form" hidden></form>
   <div id="tcs-auth-msg" role="status"></div>
-  <div class="tcs-auth-foot">© 2026 Tech Career Studio. Product of Tech Career Studio.</div>
+  <div class="tcs-auth-foot">© 2026 Virelion Technologies. Product of Virelion Technologies.</div>
  </div>
 </div>
 <button type="button" id="tcs-profile-btn" hidden aria-label="Profile menu" aria-haspopup="menu" aria-expanded="false">?</button>
@@ -306,8 +331,9 @@ body:has(>#tcs-auth-gate:not([hidden]))>*:not(#tcs-auth-gate):not(#tcs-profile-b
  <div id="tcs-pm-dp">?</div>
  <div class="tcs-pm-name" id="tcs-pm-name"></div>
  <div class="tcs-pm-email" id="tcs-pm-email"></div>
+ <div style="display:flex;align-items:center;gap:8px;margin:10px 0;font-size:.8rem;opacity:.85"><img src="https://rishijaishankarjayapriya.github.io/virelion-technologies/assets/virelion-logo.svg" alt="Virelion Technologies logo" style="width:28px;height:28px;border-radius:8px"><span>Product of Virelion Technologies</span></div>
  <button type="button" id="tcs-pm-dp-btn" role="menuitem">📷 Change DP photo</button>
- <input type="file" id="tcs-dp-file" accept="image/*" hidden>
+ <label for="tcs-dp-file" style="display:block;font-size:.85rem;font-weight:700;margin:6px 0 4px">Choose DP photo</label><input type="file" id="tcs-dp-file" accept="image/*" aria-label="Choose DP photo" style="display:block;width:100%;min-height:44px;margin:0 0 10px">
  <button type="button" id="tcs-pm-edit" role="menuitem">Edit profile</button>
  <button type="button" id="tcs-pm-logout" role="menuitem">Logout</button>
 </aside>
@@ -327,7 +353,7 @@ var CDNS=["https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabas
 window.__tcsAuthCdns=CDNS;
 function client(){if(sb)return sb;if(!window.supabase||!window.supabase.createClient)return null;
  try{sb=window.supabase.createClient(SB_URL,SB_KEY);}catch(e){return null;}return sb;}
-function authBtns(){return ["tcs-google","tcs-send-otp","tcs-verify","tcs-pw-login","tcs-pw-signup"].map(function(i){return document.getElementById(i);}).filter(Boolean);}
+function authBtns(){return ["tcs-send-otp","tcs-verify","tcs-pw-login","tcs-pw-signup"].map(function(i){return document.getElementById(i);}).filter(Boolean);}
 function setLoading(on){authBtns().forEach(function(b){b.disabled=!!on;});
  var so=document.getElementById("tcs-send-otp");if(so)so.textContent=on?"Loading login…":"Email me a login code";
  if(on)say("Loading login…",1);else if(msg.textContent==="Loading login…")say("");}
@@ -338,10 +364,10 @@ function loadScript(src,ms){return new Promise(function(res){var done=false;
  sc.onerror=function(){if(!done){done=true;clearTimeout(t);res(false);}};
  document.head.appendChild(sc);});}
 function loadSdk(){if(client())return Promise.resolve(true);
- var ms=window.__tcsCdnTimeoutMs||4000;var chain=Promise.resolve(false);
- CDNS.concat(CDNS).forEach(function(src){chain=chain.then(function(ok){
-  return ok?true:loadScript(src,ms);});});
- return chain.then(function(ok){return ok&&!!client();});}
+ var ms=window.__tcsCdnTimeoutMs||3500;
+ return Promise.race(CDNS.map(function(src){return loadScript(src,ms);})
+  .concat([new Promise(function(r){setTimeout(function(){r(false);},ms+500);})]))
+  .then(function(){return !!client();});}
 function ensureAuth(){if(client()||restMode)return Promise.resolve(true);
  if(authReady)return authReady;
  setLoading(true);
@@ -383,6 +409,12 @@ function showProfile(prefill,editing){setLoading(false);
   if(prefill&&prefill[fd[0]])i.value=prefill[fd[0]];
   if(fd[0]==="name"&&user&&user.user_metadata&&user.user_metadata.full_name&&!i.value)i.value=user.user_metadata.full_name;
   f.appendChild(l);f.appendChild(i);});
+ var dl=document.createElement("label");dl.textContent="Profile photo (DP)";f.appendChild(dl);
+ var dpPrev=document.createElement("img");dpPrev.alt="";dpPrev.style.cssText="width:76px;height:76px;border-radius:50%;object-fit:cover;display:none;margin:6px 0;background:#e5e7eb;overflow:hidden";dpPrev.onerror=function(){dpPrev.style.display="none"};
+ var curDp="";try{curDp=localStorage.getItem(dpKey())||(prefill&&prefill.dp)||"";}catch(e){}
+ if(curDp){dpPrev.src=curDp;dpPrev.style.display="block";}f.appendChild(dpPrev);
+ var dpIn=document.createElement("input");dpIn.type="file";dpIn.accept="image/*";dpIn.id="tcs-profile-dp-file";dpIn.setAttribute("aria-label","Upload profile photo");f.appendChild(dpIn);
+ dpIn.onchange=function(){var file=dpIn.files&&dpIn.files[0];if(!file)return;var rd=new FileReader();rd.onload=function(){var img=new Image();img.onload=function(){var c=document.createElement("canvas");c.width=256;c.height=256;var x=c.getContext("2d");var m=Math.min(img.width,img.height);x.drawImage(img,(img.width-m)/2,(img.height-m)/2,m,m,0,0,256,256);curDp=c.toDataURL("image/jpeg",0.82);dpPrev.src=curDp;dpPrev.style.display="block";try{localStorage.setItem(dpKey(),curDp);}catch(e){}};img.src=rd.result;};rd.readAsDataURL(file);};
  var b=document.createElement("button");b.type="submit";b.className="tcs-auth-btn";b.textContent=editing?"Save profile":"Save & open "+NAME;f.appendChild(b);
  if(editing){var cb=document.createElement("button");cb.type="button";cb.className="tcs-auth-alt";cb.textContent="Cancel";
   cb.onclick=function(){say("");openApp();};f.appendChild(cb);}
@@ -390,7 +422,7 @@ function showProfile(prefill,editing){setLoading(false);
   FIELDS.forEach(function(fd){p[fd[0]]=f.elements[fd[0]].value.trim();});
   for(var i=0;i<FIELDS.length;i++){if(FIELDS[i][3]&&!p[FIELDS[i][0]]){say("Please fill: "+FIELDS[i][1]);return;}}
   if(p.phone&&p.phone.replace(/\D/g,"").length<10){say("Please enter a valid phone number.");return;}
-  localStorage.setItem("tcs_profile_"+SLUG,JSON.stringify(p));say("Saving…",1);
+  try{var _dp=localStorage.getItem(dpKey());if(_dp)p.dp=_dp;}catch(e){}localStorage.setItem("tcs_profile_"+SLUG,JSON.stringify(p));say("Saving…",1);
   pushRow(profileKey(),p).then(function(){openApp();});};
  gate.hidden=false;}
 function dpKey(){return "tcs_dp_"+SLUG;}
@@ -398,8 +430,8 @@ function showProfileBtn(){var p=localProfile()||{};var nm=p.name||(user&&user.us
  var em=(user&&user.email)||p.email||"";var btn=document.getElementById("tcs-profile-btn");
  var dp=localStorage.getItem(dpKey())||p.dp||"";
  var initial=((nm||em||"?").trim().charAt(0)||"?").toUpperCase();
- if(dp){btn.innerHTML='<img alt="Profile photo">';btn.querySelector("img").src=dp;
-  var d=document.getElementById("tcs-pm-dp");d.innerHTML='<img alt="Profile photo">';d.querySelector("img").src=dp;}
+ if(dp){btn.innerHTML='<img alt="">';var _bi=btn.querySelector("img");_bi.onerror=function(){btn.textContent=initial;};_bi.src=dp;
+  var d=document.getElementById("tcs-pm-dp");d.innerHTML='<img alt="">';var _di=d.querySelector("img");_di.onerror=function(){d.textContent=initial;};_di.src=dp;}
  else{btn.textContent=initial;document.getElementById("tcs-pm-dp").textContent=initial;}
  document.getElementById("tcs-pm-name").textContent=nm||"My profile";
  document.getElementById("tcs-pm-email").textContent=em;
@@ -414,8 +446,8 @@ function openDrawer(){showProfileBtn();
 function openApp(){setLoading(false);gate.hidden=true;closeDrawer();showProfileBtn();
  pullSync();startSyncWatch();}
 function collect(){var d={};for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
- if(/^sb-/.test(k)||/^tcs_profile_/.test(k)||/password|passwd|auth|session|token/i.test(k))continue;
- d[k]=window.__tcsPurgeString?window.__tcsPurgeString(localStorage.getItem(k)):localStorage.getItem(k);}return d;}
+ if(/^sb-/.test(k)||/^tcs_profile_/.test(k)||/^tcs_dp_/.test(k)||/^tcs_rest_session_/.test(k)||/^tcs_sync_ts_/.test(k)||/password|passwd|auth|session|token/i.test(k))continue;
+ var _v=localStorage.getItem(k);if(window.__virelionScrubString)_v=window.__virelionScrubString(_v);d[k]=window.__tcsPurgeString?window.__tcsPurgeString(_v):_v;}return d;}
 function pushRow(app,data){if(!user)return Promise.resolve(false);
  var row={user_id:user.id,app:app,data:data,updated_at:new Date().toISOString()};
  var c=client();
@@ -439,14 +471,15 @@ function pullSync(){if(!user)return;
  fetchRow(SLUG).then(function(cloud){if(!cloud)return;
   var localTs=+localStorage.getItem("tcs_sync_ts_"+SLUG)||0;
   if(cloud.keys&&(cloud.ts||0)>localTs){Object.keys(cloud.keys).forEach(function(k){
-   if(!/password|auth|session|token/i.test(k))localStorage.setItem(k,window.__tcsPurgeString?window.__tcsPurgeString(cloud.keys[k]):cloud.keys[k]);});lastHash="";setTimeout(function(){try{pushSync();}catch(e){}},500);if(window.__tcsSamplePurgedReload!==1){window.__tcsSamplePurgedReload=1;var _raw=JSON.stringify(cloud.keys);if(window.__tcsPurgeString&&window.__tcsPurgeString(_raw)!==_raw)setTimeout(function(){location.reload();},800);}
+   if(!/password|auth|session|token/i.test(k)){var _cv=cloud.keys[k];if(window.__virelionScrubString)_cv=window.__virelionScrubString(_cv);localStorage.setItem(k,window.__tcsPurgeString?window.__tcsPurgeString(_cv):_cv)}});lastHash="";setTimeout(function(){try{pushSync();}catch(e){}},500);if(window.__tcsSamplePurgedReload!==1){window.__tcsSamplePurgedReload=1;var _raw=JSON.stringify(cloud.keys);if(window.__tcsPurgeString&&window.__tcsPurgeString(_raw)!==_raw)setTimeout(function(){location.reload();},800);}
    localStorage.setItem("tcs_sync_ts_"+SLUG,String(cloud.ts));lastHash=JSON.stringify(collect());}})
  .catch(function(){});}
 function startSyncWatch(){if(syncTimer)return;
  syncTimer=setInterval(pushSync,15000);
  window.addEventListener("beforeunload",pushSync);
  window.addEventListener("online",function(){pullSync();pushSync();});}
-function afterLogin(u){user=u;var lp=localProfile();
+var _afterLoginFor=null;
+function afterLogin(u){if(!u)return;if(_afterLoginFor===u.id&&user)return;_afterLoginFor=u.id;user=u;var lp=localProfile();
  if(lp&&lp.email===u.email){openApp();return;}
  fetchRow(profileKey()).then(function(d){
   if(d&&d.name){localStorage.setItem("tcs_profile_"+SLUG,JSON.stringify(d));openApp();}
@@ -457,6 +490,11 @@ function init(){
   var t=(el.textContent||"").trim().toLowerCase();
   if(/continue without account|no account needed|continue as guest|guest login|demo account/.test(t))el.remove();});
  gate.hidden=false;setLoading(true);
+ var _hp=new URLSearchParams((location.hash||"").slice(1));
+ var _qp=new URLSearchParams(location.search||"");
+ var _aerr=_hp.get("error_description")||_qp.get("error_description")||_hp.get("error")||_qp.get("error");
+ if(_aerr){try{history.replaceState(null,"",location.pathname);}catch(e){}
+  ensureAuth();say("Login did not complete ("+String(_aerr).replace(/\+/g," ").slice(0,120)+"). Please try again.");return;}
  if(location.hash&&location.hash.indexOf("access_token=")>-1){
   var hp=new URLSearchParams(location.hash.slice(1));
   var at=hp.get("access_token");
@@ -465,7 +503,7 @@ function init(){
    restFetch("/auth/v1/user").then(function(r){
     if(r.ok&&r.json){restSession.user=r.json;saveRestSession(restSession);
      restMode=true;setLoading(false);afterLogin(r.json);}
-    else{restSession=null;ensureAuth();}}).catch(function(){ensureAuth();});
+    else{restSession=null;setLoading(false);say("Google login could not be verified. Please try again.");ensureAuth();}}).catch(function(){setLoading(false);say("Network issue verifying Google login. Check internet and try again.");ensureAuth();});
    return;}}
  var stored=storedSession();
  if(stored){restSession=stored;
@@ -483,11 +521,7 @@ function init(){
 }
 document.getElementById("tcs-google").onclick=function(){
  say("Opening Google…",1);
- ensureAuth().then(function(){var c=client();
-  if(!c){window.__tcsGoogleRedirect=googleUrl();location.href=googleUrl();return;}
-  c.auth.signInWithOAuth({provider:"google",options:{redirectTo:AUTH_REDIRECT}})
-  .then(function(r){if(r.error){window.__tcsGoogleRedirect=googleUrl();location.href=googleUrl();}})
-  .catch(function(){window.__tcsGoogleRedirect=googleUrl();location.href=googleUrl();});});};
+ window.__tcsGoogleRedirect=googleUrl();location.href=googleUrl();};
 document.getElementById("tcs-send-otp").onclick=function(){
  var email=document.getElementById("tcs-email").value.trim();
  if(!validEmail(email))return say("Please enter a valid email address.");
@@ -526,7 +560,7 @@ function pwAuth(signup){
  say(signup?"Creating account…":"Logging in…",1);
  ensureAuth().then(function(){var c=client();
   if(c){var p=signup?c.auth.signUp({email:email,password:pw}):c.auth.signInWithPassword({email:email,password:pw});
-   p.then(function(r){if(r.error)return say(r.error.message||"Login failed.");
+   p.then(function(r){if(r.error)return say(/invalid login credentials/i.test(r.error.message||"")?"Wrong email or password. New here? Tap \u2018Create account\u2019 below.":(r.error.message||"Login failed."));
     if(r.data&&r.data.user&&r.data.session)afterLogin(r.data.user);
     else say("Account created. Confirm your email, then login.",1);})
    .catch(function(){say("Login failed. Check internet and try again.");});return;}
@@ -617,7 +651,7 @@ body:has(>#tcs-quick-add:not([hidden])){padding-bottom:calc(240px + env(safe-are
 
 <!--tcs-drawer-nav-->
 <style id="tcs-drawer-nav-css">
-/* bottom menu venda — side drawer dhaan */
+/* no bottom menu — side drawer only */
 .bottomnav,.bottom-nav,.dock,#bottomNav,.tabbar,.bottom-bar{display:none!important}
 body:has(>#tcs-quick-add:not([hidden])){padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 #tcs-hamburger{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:12px;width:44px;height:44px;border-radius:50%;z-index:2147482000;background:rgba(17,24,39,.92);color:#fff;border:2px solid rgba(255,255,255,.9);font-size:19px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;padding:0}
@@ -697,25 +731,25 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 </style>
 <button id="tcsChatFab" aria-label="Open AI chatbot">🤖 AI Chat</button>
 <div id="tcsChatPanel" role="dialog" aria-label="AI chatbot">
-<div class="tc-head"><div>🤖</div><div><b>Agent Bazaar AI</b><small>42 AI agents for work & business · Ask me anything</small></div><button id="tcsChatClose" aria-label="Close chat">✕</button></div>
+<div class="tc-head"><div>🤖</div><div><b>Agent Bazaar AI</b><small>42 AI agents for work & business · Product of Virelion Technologies</small></div><button id="tcsChatClose" aria-label="Close chat">✕</button></div>
 <div id="tcsChatBody"></div>
 <div id="tcsChatChips"></div>
-<div id="tcsChatFoot"><button class="tc-mic" id="tcsChatMic" aria-label="Voice input">🎤</button><input id="tcsChatIn" placeholder="Ask in English / Tanglish…" autocomplete="off"><button id="tcsChatSend">Send</button></div>
+<div id="tcsChatFoot"><button class="tc-mic" id="tcsChatMic" aria-label="Voice input">🎤</button><input id="tcsChatIn" placeholder="Ask in English…" autocomplete="off"><button id="tcsChatSend">Send</button></div>
 </div>
 <script>
 (function(){var CFG={"slug": "agent-bazaar", "name": "Agent Bazaar", "tag": "42 AI agents for work & business", "topics": [["agents", "Store has 42 agents for writing, business, study and more. Open any agent and start."], ["price", "One session starts at ₹49. Plus ₹294/month and Pro ₹588/month give more usage."], ["own agent", "Agents are built and owned by Agent Bazaar — you use them, no export or resale."]]};var KEY='tcs-chat-'+CFG.slug;var body=document.getElementById('tcsChatBody'),panel=document.getElementById('tcsChatPanel'),input=document.getElementById('tcsChatIn');
 function add(t,who){var d=document.createElement('div');d.className='tc-msg '+(who==='me'?'tc-me':'tc-ai');d.textContent=t;body.appendChild(d);body.scrollTop=body.scrollHeight;try{var h=JSON.parse(localStorage.getItem(KEY)||'[]');h.push([who,t]);localStorage.setItem(KEY,JSON.stringify(h.slice(-30)))}catch(e){}return d}
 function reply(q){q=(' '+q.toLowerCase()+' ');
  for(var i=0;i<CFG.topics.length;i++){var ks=CFG.topics[i][0].split(' ');for(var j=0;j<ks.length;j++){if(ks[j].length>2&&q.indexOf(ks[j])>-1)return CFG.topics[i][1]}}
- if(/price|plan|cost|charge|subscription|evlo|rate/.test(q))return 'Open the Pricing section in '+CFG.name+' to see all plans with features. Trial starts at just ₹10.xx for 1 day in most apps.';
+ if(/price|plan|cost|charge|subscription|rate/.test(q))return 'Open the Pricing section in '+CFG.name+' to see all plans with features. Trial starts at just ₹10.xx for 1 day in most apps.';
  if(/pay|upi|fampay|utr|access code|unlock|verify/.test(q))return 'Pay the exact amount shown (unique paise) to the FamPay UPI QR, then enter your email + 12-digit UTR. Access unlocks automatically after exact amount + UTR match. Never share a screenshot alone.';
  if(/login|sign|google|otp|password|account/.test(q))return 'Login is mandatory and safe: Continue with Google, or email login code, or email + password. Your data syncs to your account.';
- if(/refund|cancel/.test(q))return 'For refund or cancellation help, message Tech Career Studio on WhatsApp: 9047070597 with your payment UTR.';
- if(/contact|support|help|whatsapp|phone|problem|issue|error|work aagala|varala/.test(q))return 'I can help here — ask about features, price, payment or login. For human support, WhatsApp Tech Career Studio: 9047070597.';
- if(/language|tamil|hindi|english/.test(q))return CFG.name+' is English by default for the whole world. You can ask me in Tanglish too — I understand.';
- if(/hi|hello|hey|vanakkam|hai/.test(q))return 'Hello! 👋 I am '+CFG.name+' AI. Ask me about '+CFG.tag.toLowerCase()+', price, payment or login.';
- if(/thank|nandri|super|good|nice/.test(q))return 'You are welcome! 😊 Anything else about '+CFG.name+'?';
- if(/who|owner|company|tech career/.test(q))return CFG.name+' is a Product of Tech Career Studio, Salem.';
+ if(/refund|cancel/.test(q))return 'For refund or cancellation help, message Virelion Technologies on WhatsApp: 9047070597 with your payment UTR.';
+ if(/contact|support|help|whatsapp|phone|problem|issue|error/.test(q))return 'I can help here — ask about features, price, payment or login. For human support, WhatsApp Virelion Technologies: 9047070597.';
+ if(/language|tamil|hindi|english/.test(q))return CFG.name+' is English by default for the whole world.';
+ if(/hi|hello|hey/.test(q))return 'Hello! 👋 I am '+CFG.name+' AI. Ask me about '+CFG.tag.toLowerCase()+', price, payment or login.';
+ if(/thank|super|good|nice/.test(q))return 'You are welcome! 😊 Anything else about '+CFG.name+'?';
+ if(/who|owner|company|tech career|virelion/.test(q))return CFG.name+' is a Product of Virelion Technologies, Salem.';
  if(/time|date|today/.test(q))return 'Today is '+new Date().toLocaleString('en-IN',{dateStyle:'full',timeStyle:'short'})+'.';
  var m=q.match(/(\d+(?:\.\d+)?)\s*([+\-*/x])\s*(\d+(?:\.\d+)?)/);if(m){var a=+m[1],b=+m[3],r=m[2]==='+'?a+b:m[2]==='-'?a-b:(m[2]==='/'?(b?a/b:'∞'):a*b);return a+' '+m[2]+' '+b+' = '+r}
  return 'Good question! In '+CFG.name+' I can explain: '+CFG.topics.map(function(t){return t[0]}).join(', ')+', price, payment and login. Tap a suggestion below or ask in simple words.'}
@@ -758,7 +792,7 @@ function show(){
  +(em?'<p style="color:#111827;font-weight:700;margin:0 0 18px;overflow-wrap:anywhere"></p>':'<p style="margin:0 0 18px"></p>')
  +'<button type="button" id="tcs-lv-continue" style="display:block;width:100%;min-height:52px;border:0;border-radius:14px;background:#4f46e5;color:#fff;font-weight:800;font-size:1rem;cursor:pointer;padding:14px"></button>'
  +'<button type="button" id="tcs-lv-switch" style="display:block;width:100%;min-height:48px;border:0;background:transparent;color:#4f46e5;font-weight:700;font-size:.95rem;cursor:pointer;padding:12px 8px 2px">Use a different account</button>'
- +'<div style="color:#9ca3af;font-size:.78rem;margin-top:14px">© 2026 Tech Career Studio. Product of Tech Career Studio.</div></div>';
+ +'<div style="color:#9ca3af;font-size:.78rem;margin-top:14px">© 2026 Virelion Technologies. Product of Virelion Technologies.</div></div>';
  ov.querySelector("h1").textContent=name;
  if(em)ov.querySelectorAll("p")[1].textContent="Logged in as "+em;
  ov.querySelector("#tcs-lv-continue").textContent="Continue to "+name;
@@ -783,5 +817,61 @@ setTimeout(check,1800);
 })();
 </script>
 <!--/tcs-login-visible-->
-<a href="privacy.html" style="position:fixed;left:10px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:60;font-size:11px;color:#123332;background:rgba(247,240,225,.94);border:1px solid #123332;padding:4px 8px;border-radius:999px;text-decoration:none">Privacy</a><script>if(window.Capacitor&&navigator.serviceWorker){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister()))}</script></body>
+<style id="ab-azfix-css">
+body:has(.modal-back) #tcs-quick-add,body:has(.modal-back) #tcsChatFab{display:none!important}
+html{scroll-padding-top:160px}
+.section,#store,.hero{scroll-margin-top:160px}
+#tcs-profile-btn img,#tcs-pm-dp img{color:transparent;font-size:0}
+@media(min-width:1024px){#tcs-hamburger{display:none!important}#tcsChatFab{left:112px!important}header,.topbar{padding-left:112px!important}}
+@media(max-width:1023px){header,.topbar{padding-left:70px!important}.brand{margin-left:2px}}
+.modal-back{z-index:2147482100!important}
+#toastRoot{z-index:2147482200!important}
+body{padding-bottom:calc(190px + env(safe-area-inset-bottom,0px))}
+.hero,.section,.plan,.spot-card{scroll-margin-bottom:190px}
+#tcs-quick-add.ab-hide,#tcsChatFab.ab-hide{opacity:0!important;pointer-events:none!important}
+@media(max-width:640px){
+ #tcs-quick-add{right:10px!important;bottom:calc(150px + env(safe-area-inset-bottom,0px))!important;padding:11px 15px!important;font-size:.92rem!important}
+ #tcsChatFab{left:10px!important;bottom:calc(10px + env(safe-area-inset-bottom,0px))!important;padding:10px 13px!important;font-size:13px!important}
+ .top-actions{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) auto!important;gap:7px!important;width:100%}
+ .pill-select{min-width:0!important;overflow:hidden}
+ .pill-select select{width:100%!important;min-width:0!important;max-width:none!important;font-size:13px!important;text-overflow:ellipsis}
+ .hero-cta .btn{position:relative;z-index:2}
+ .spotlight{margin-bottom:18px}
+}
+.ticker{padding-right:56px}
+header,.topbar{padding-right:60px!important}
+.search-clear{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--ink);background:var(--paper2);color:var(--ink);font-weight:900;cursor:pointer}
+.search-clear[hidden]{display:none}
+#tcsChatFab,#tcs-quick-add{transition:opacity .18s}
+#tcs-auth-gate{align-items:flex-start!important;padding-bottom:calc(36px + env(safe-area-inset-bottom,0px))!important}
+.tcs-auth-card{margin:auto;padding-bottom:30px!important}
+#tcs-profile-form{padding-bottom:18px}
+#tcs-profile-form .tcs-auth-alt{min-height:48px;display:block;margin-top:6px;padding:14px 10px 18px}
+@media(max-width:640px){#tcsChatFab{bottom:calc(88px + env(safe-area-inset-bottom,0px))!important}}
+</style>
+<script id="ab-azfix-js">
+(function(){
+ function rects(el){return el.getBoundingClientRect()}
+ function overlap(a,b){return a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top}
+ function guard(){
+  var floats=[document.getElementById('tcs-quick-add'),document.getElementById('tcsChatFab')].filter(Boolean);
+  var modal=document.querySelector('.modal-back');
+  var targets=Array.prototype.slice.call(document.querySelectorAll('.hero,.hero-cta .btn,.spot-card,.plan,.panel,.stats,.wallet-chip,.card,.card-cta,.railnav,.rail-scroll,.bundle-card,.how-card,.section-head,input,select,textarea,.searchbar,.bottomnav'));
+  floats.forEach(function(f){
+   if(modal||f.hidden){f.classList.add('ab-hide');return}
+   var fr=rects(f),hit=false;
+   for(var i=0;i<targets.length;i++){var t=targets[i];if(t===f||t.offsetParent===null&&getComputedStyle(t).position!=='fixed')continue;var tr=rects(t);if(tr.width&&tr.height&&overlap(fr,tr)){hit=true;break}}
+   f.classList.toggle('ab-hide',hit);
+  });
+ }
+ var tick=false;
+ function queue(){if(tick)return;tick=true;requestAnimationFrame(function(){tick=false;guard()})}
+ addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);
+ new MutationObserver(queue).observe(document.documentElement,{childList:true,subtree:true});
+ setInterval(guard,450);guard();setTimeout(guard,300);setTimeout(guard,1000);
+ document.addEventListener('pointerdown',function(e){var i=e.target.closest&&e.target.closest('#searchInput,.tcs-search');if(i){if(/@/.test(i.value))i.value='';i.removeAttribute('readonly')}},true);
+ document.addEventListener('focusin',function(e){var i=e.target;if(i&&(i.id==='searchInput'||(i.classList&&i.classList.contains('tcs-search')))){if(/@/.test(i.value))i.value='';i.removeAttribute('readonly')}});
+})();
+</script>
+<script>if(window.Capacitor&&navigator.serviceWorker){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister()))}</script></body>
 </html>

@@ -54,3 +54,5 @@
 `feature-graphic-1024x500.png`, `screenshot-1..4-1080x1920.png`
 (labeled preview mockups — replace with real device captures of the signed
 build before production; Play requires actual app screenshots).
+
+© 2026 Virelion Technologies. Product of Virelion Technologies.
